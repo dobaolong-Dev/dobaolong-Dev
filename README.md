@@ -12,7 +12,7 @@
 </p>
 <p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=jemery-123&theme=dracula&column=3&margin-w=15&margin-h=15" alt="jemery-123" /></a> </p>
 
-- 📫 How to reach me **ahamedkbr85@gmail.com**
+- 📫 How to reach me **tms.web72@gmail.com**
 
 <p align="center"><img align="center" src="https://github-readme-stats.vercel.app/api?username=jemery-123&show_icons=true&locale=en&theme=dracula" alt="jemery-123" /></p>
 
