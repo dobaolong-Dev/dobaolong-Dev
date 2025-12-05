@@ -14,12 +14,6 @@
 
 - 📫 How to reach me **dob58263@gmail.com**
 
-<p align="center"><img align="center" src="https://github-readme-stats.vercel.app/api?username=dobaolong-Dev&show_icons=true&locale=en&theme=dracula" alt="dobaolong-Dev" /></p>
-
-<p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dobaolong-Dev&theme=dracula" alt="dobaolong-Dev" /></p>
-
-<p align="center"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=dobaolong-Dev&show_icons=true&locale=en&layout=compact&theme=dracula" alt="dobaolong-Dev" /></p>
-
 ## Leetcode
 <p align="center"><img src="https://leetcard.jacoblin.cool/dobaolong-Dev" alt="dobaolong-Dev" /></p>
 
